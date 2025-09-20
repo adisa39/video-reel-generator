@@ -1,0 +1,4 @@
+moviepy==1.0.3
+gTTS==2.5.1
+pygame==2.5.2
+Pillow==10.2.0
